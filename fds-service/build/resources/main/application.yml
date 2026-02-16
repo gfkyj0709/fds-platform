@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+spring:
+  threads:
+    virtual:
+      enabled: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+
+fds:
+  decision:
+    timeout-ms: 700
+    policy-version: "policy-v1"
+    rule-version: "rules-v1"
+    ttl-seconds: 600
